@@ -22,5 +22,357 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Times New Roman', serif;
+}
+
+/* Epic Manuscript Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-right {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slide-left {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 10px rgba(180, 83, 9, 0.3); }
+  50% { text-shadow: 0 0 20px rgba(180, 83, 9, 0.6), 0 0 30px rgba(180, 83, 9, 0.4); }
+}
+
+@keyframes title-reveal {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px) scale(0.9); 
+    letter-spacing: -0.05em;
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0) scale(1); 
+    letter-spacing: 0.05em;
+  }
+}
+
+@keyframes expand {
+  from { transform: scaleX(0); opacity: 0; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes type-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fade-in-line {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+  20%, 40%, 60%, 80% { transform: translateX(2px); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(2deg); }
+}
+
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(-1deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(-8px) rotate(1deg); }
+  50% { transform: translateY(0px) rotate(-1deg); }
+}
+
+@keyframes column-rise {
+  from { transform: translateY(20px) scaleY(0.8); opacity: 0; }
+  to { transform: translateY(0) scaleY(1); opacity: 1; }
+}
+
+@keyframes column-rise-delayed {
+  from { transform: translateY(20px) scaleY(0.8); opacity: 0; }
+  to { transform: translateY(0) scaleY(1); opacity: 1; }
+}
+
+@keyframes spin-very-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spin-very-slow-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes bounce-gentle-delayed {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-2deg) translateX(0px); }
+  50% { transform: rotate(2deg) translateX(2px); }
+}
+
+@keyframes sway-delayed {
+  0%, 100% { transform: rotate(2deg) translateX(0px); }
+  50% { transform: rotate(-2deg) translateX(-2px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes shimmer-delayed {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes shimmer-vertical {
+  0% { background-position: 0 -200%; }
+  100% { background-position: 0 200%; }
+}
+
+@keyframes shimmer-vertical-delayed {
+  0% { background-position: 0 200%; }
+  100% { background-position: 0 -200%; }
+}
+
+@keyframes title-glow {
+  0%, 100% { 
+    filter: drop-shadow(0 0 5px rgba(180, 83, 9, 0.3)); 
+    text-shadow: 0 0 10px rgba(180, 83, 9, 0.2);
+  }
+  50% { 
+    filter: drop-shadow(0 0 15px rgba(180, 83, 9, 0.6)); 
+    text-shadow: 0 0 20px rgba(180, 83, 9, 0.4);
+  }
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-10px) scale(1.05); }
+}
+
+@keyframes pulse-gentle-delayed {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+/* Animation Classes */
+.animate-fade-in {
+  animation: fade-in 1s ease-out;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.8s ease-out;
+}
+
+.animate-slide-right {
+  animation: slide-right 0.8s ease-out 0.2s both;
+}
+
+.animate-slide-left {
+  animation: slide-left 0.8s ease-out 0.4s both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out 0.6s both;
+}
+
+.animate-glow {
+  animation: glow 3s ease-in-out infinite;
+}
+
+.animate-title-reveal {
+  animation: title-reveal 1s ease-out 0.3s both;
+}
+
+.animate-expand {
+  animation: expand 0.8s ease-out 0.5s both;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+.animate-type-in {
+  animation: type-in 0.5s ease-out;
+}
+
+.animate-fade-in-line {
+  animation: fade-in-line 0.3s ease-out both;
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 7s ease-in-out infinite 1s;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 8s ease-in-out infinite 2s;
+}
+
+.animate-column-rise {
+  animation: column-rise 1.5s ease-out 0.8s both;
+}
+
+.animate-column-rise-delayed {
+  animation: column-rise-delayed 1.5s ease-out 1.2s both;
+}
+
+.animate-spin-very-slow {
+  animation: spin-very-slow 20s linear infinite;
+}
+
+.animate-spin-very-slow-reverse {
+  animation: spin-very-slow-reverse 25s linear infinite;
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
+}
+
+.animate-bounce-gentle-delayed {
+  animation: bounce-gentle-delayed 2s ease-in-out infinite 0.5s;
+}
+
+.animate-sway {
+  animation: sway 4s ease-in-out infinite;
+}
+
+.animate-sway-delayed {
+  animation: sway-delayed 5s ease-in-out infinite 1s;
+}
+
+.animate-shimmer {
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+.animate-shimmer-delayed {
+  background-size: 200% 100%;
+  animation: shimmer-delayed 3s ease-in-out infinite 1s;
+}
+
+.animate-shimmer-vertical {
+  background-size: 100% 200%;
+  animation: shimmer-vertical 4s ease-in-out infinite;
+}
+
+.animate-shimmer-vertical-delayed {
+  background-size: 100% 200%;
+  animation: shimmer-vertical-delayed 4s ease-in-out infinite 1.5s;
+}
+
+.animate-title-glow {
+  animation: title-glow 4s ease-in-out infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4s ease-in-out infinite;
+}
+
+.animate-pulse-gentle-delayed {
+  animation: pulse-gentle-delayed 3s ease-in-out infinite 0.8s;
+}
+
+/* Hover Effects */
+.group:hover .group-hover\:translate-x-full {
+  transform: translateX(100%);
+}
+
+/* Custom Scrollbar for Epic Feel */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 8px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: rgba(180, 83, 9, 0.1);
+  border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: rgba(180, 83, 9, 0.3);
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 83, 9, 0.5);
 }
